@@ -1,0 +1,2 @@
+import ProposalList from '@/components/ProposalList'
+export default function ProposalsPage(){return (<div className='space-y-6'><div className='card'><h1 className='text-xl font-semibold mb-2'>本日のお見合い提案（最大3件）</h1><p className='opacity-80'>提案は毎朝9時（JST）に更新されます。</p></div><ProposalList/></div>)}

@@ -1,0 +1,1 @@
+export default function MatchesPage(){return (<div className='card'><h1 className='text-xl font-semibold mb-2'>マッチ一覧</h1><p className='opacity-80'>相互Yesになった相手がここに表示されます（βではダミー）。</p></div>)}
